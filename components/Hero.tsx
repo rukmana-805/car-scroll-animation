@@ -203,7 +203,7 @@ export default function Hero() {
 
       <img
         ref={carRef}
-        src="/car.png"
+        src="./car.png"
         alt="Car"
         className="absolute bottom-10 w-[280px] md:w-[500px]"
       />
